@@ -69,7 +69,7 @@ msg/zhocn/menu.msgbnd.dcx   menus, dialogue, subtitles
 ## Credits
 
 - Original mod: [Malevolence](https://www.nexusmods.com/sekiro/mods/1819)
-- Original author: [RotoMaticYT](https://www.nexusmods.com/profile/RotoMaticYT)
+- Original author: [*RotoMaticYT*](https://www.nexusmods.com/profile/RotoMaticYT)
 - Original repository: [GitHub](https://github.com/rotomaticofficial-spec/Malevolence-Nexus-Page-Repo)
  
 ## License
